@@ -1,106 +1,1032 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-  <!-- Basic -->
   <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1" />
-  <title>Stock Education Hub – Start Learning</title>
-  <meta name="description" content="100% free stock market education. Learn chart reading, technical analysis, and risk management. No buy/sell tips. For learning purpose only.">
-  <link rel="canonical" href="https://example.com/">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>KRISHNA CRYPTO - Join Official Telegram Channel</title>
+  <!-- Preconnect for faster Meta Pixel & Font loading -->
+  <link rel="preconnect" href="https://connect.facebook.net" crossorigin />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&display=swap" rel="stylesheet" />
 
-  <!-- Performance -->
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@500;700&display=swap" rel="stylesheet">
+  <!-- Meta Pixel Code -->
+  <script>
+    !function(f,b,e,v,n,t,s)
+    {if(f.fbq)return;n=f.fbq=function(){n.callMethod?
+    n.callMethod.apply(n,arguments):n.queue.push(arguments)};
+    if(!f._fbq)f._fbq=n;n.push=n;n.loaded=!0;n.version='2.0';
+    n.queue=[];t=b.createElement(e);t.async=!0;
+    t.src=v;s=b.getElementsByTagName(e)[0];
+    s.parentNode.insertBefore(t,s)}(window, document,'script',
+    'https://connect.facebook.net/en_US/fbevents.js');
+    fbq('init', '1522372399780737');
+    fbq('track', 'PageView');
+  </script>
+  <noscript><img height="1" width="1" style="display:none"
+  src="https://www.facebook.com/tr?id=1522372399780737&ev=PageView&noscript=1"
+  /></noscript>
+  <!-- End Meta Pixel Code -->
 
-  <!-- Favicons (optional) -->
-  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>📊</text></svg>">
-
-  <!-- Open Graph -->
-  <meta property="og:title" content="Stock Education Hub – Start Learning">
-  <meta property="og:description" content="Learn charts & risk management. No buy/sell tips. 100% educational.">
-  <meta property="og:type" content="website">
-  <meta property="og:url" content="https://example.com/">
-  <meta property="og:image" content="https://images.unsplash.com/photo-1486406146926-c627a92ad1ab?q=80&w=1600&auto=format&fit=crop">
-
-  <!-- Minimal CSS (inline for speed) -->
   <style>
-    :root{
-      --bg1:#0c0c1d;
-      --bg2:#1a1a2b;
-      --brand: #ffcc00;
-      --brand-2:#00f0ff;
-      --text:#ffffff;
-      --muted:#b5b5c3;
+    /* Fixed CSS Reset & Base Setup */
+    * {
+      box-sizing: border-box;
+      font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+      margin: 0;
+      padding: 0;
     }
-    *{box-sizing:border-box}
-    html,body{margin:0;padding:0}
-    body{
-      font-family: 'Inter', system-ui, -apple-system, Segoe UI, Roboto, Arial, sans-serif;
-      color:var(--text);
-      background:
-        linear-gradient(135deg, rgba(0,0,0,.45), rgba(0,0,0,.45)),
-        url('https://images.unsplash.com/photo-1486406146926-c627a92ad1ab?q=80&w=1600&auto=format&fit=crop') no-repeat center/cover fixed;
-      -webkit-font-smoothing:antialiased; -moz-osx-font-smoothing:grayscale;
-      min-height:100vh;
+
+    body {
+      min-height: 100vh;
+      padding: 14px 14px 68px;
+      background-color: #05080f;
+      background-image:
+        radial-gradient(circle at 20% 10%, rgba(245, 158, 11, 0.14) 0%, transparent 45%),
+        radial-gradient(circle at 80% 0%, rgba(14, 165, 233, 0.18) 0%, transparent 45%),
+        radial-gradient(circle at 50% 100%, rgba(16, 185, 129, 0.10) 0%, transparent 50%);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      color: #f8fafc;
+      overflow-x: hidden;
+      position: relative;
     }
-    .container{
-      max-width:520px; margin:0 auto; padding:24px 18px; text-align:center; min-height:100vh; display:flex; flex-direction:column; justify-content:center;
-      backdrop-filter: saturate(130%);
+
+    /* Subtle Tech Grid Overlay */
+    body::before {
+      content: '';
+      position: fixed;
+      inset: 0;
+      background-image:
+        linear-gradient(rgba(255, 255, 255, 0.025) 1px, transparent 1px),
+        linear-gradient(90deg, rgba(255, 255, 255, 0.025) 1px, transparent 1px);
+      background-size: 36px 36px;
+      pointer-events: none;
+      z-index: 0;
+      mask-image: radial-gradient(circle at center, black 40%, transparent 90%);
+      -webkit-mask-image: radial-gradient(circle at center, black 40%, transparent 90%);
     }
-    .badge{display:inline-block; font-size:.78rem; padding:6px 10px; border:1px solid #2a2a3a; border-radius:999px; color:#d6eaff; background:rgba(0,240,255,.08); margin-bottom:14px}
-    h1{font-size:1.9rem; line-height:1.2; margin:6px 0 10px; background:linear-gradient(90deg,var(--brand-2),var(--brand)); -webkit-background-clip:text; background-clip:text; color:transparent;}
-    .sub{font-size:1rem; color:var(--muted); margin:0 auto 16px; max-width:36ch}
-    .pill{
-      display:inline-flex; align-items:center; gap:8px; padding:8px 12px; border-radius:999px; background:rgba(0,255,153,.07); border:1px dashed rgba(0,255,153,.35); color:#d8ffe9; font-size:.9rem; margin:6px 0 18px;
+
+    @media (min-width: 640px) {
+      body { padding: 24px 24px 68px; }
     }
-    ul.bullets{list-style:none; padding:0; margin:0 0 18px}
-    ul.bullets li{margin:8px 0; color:#e9eef9}
-    .cta{
-      display:inline-block; text-decoration:none; background:var(--brand); color:#041b14; padding:14px 18px; font-weight:700; border-radius:12px; box-shadow:0 0 0 0 rgba(0,255,153,.6); transform:translateZ(0);
-      transition:transform .15s ease;
-      animation:pulse 1.6s infinite;
+
+    /* Main Glassmorphic Card */
+    .landing-card {
+      position: relative;
+      z-index: 1;
+      width: 100%;
+      max-width: 440px;
+      padding: 30px 22px 24px;
+      background: linear-gradient(165deg, rgba(16, 24, 40, 0.92) 0%, rgba(9, 14, 26, 0.96) 55%, rgba(6, 10, 20, 0.98) 100%);
+      backdrop-filter: blur(18px);
+      -webkit-backdrop-filter: blur(18px);
+      border: 1px solid rgba(245, 158, 11, 0.22);
+      border-radius: 28px;
+      box-shadow:
+        0 30px 70px rgba(0, 0, 0, 0.75),
+        0 0 40px rgba(14, 165, 233, 0.08),
+        inset 0 1px 0 rgba(255, 255, 255, 0.14);
+      overflow: hidden;
+      animation: cardEntrance 0.55s cubic-bezier(0.16, 1, 0.3, 1) both;
     }
-    .cta:active{transform:scale(.98)}
-    @keyframes pulse{
-      0%{box-shadow:0 0 0 0 rgba(0,255,153,.55)}
-      70%{box-shadow:0 0 0 20px rgba(0,255,153,0)}
-      100%{box-shadow:0 0 0 0 rgba(0,255,153,0)}
+
+    /* Top Accent Glow Bar */
+    .landing-card::before {
+      content: '';
+      position: absolute;
+      top: 0;
+      left: 15%;
+      right: 15%;
+      height: 2px;
+      background: linear-gradient(90deg, transparent, #f59e0b, #38bdf8, transparent);
+      box-shadow: 0 0 16px rgba(245, 158, 11, 0.8);
     }
-    .fineprint{font-size:.86rem; color:var(--muted); margin:18px auto 0; max-width:44ch}
-    .disclaimer{font-size:.78rem; color:#9aa4b2; margin:18px auto 0; max-width:50ch}
-    .safe{display:flex; align-items:center; justify-content:center; gap:8px; margin-top:14px; color:#a1ffd6; font-size:.9rem}
-    .shield{width:18px; height:18px; display:inline-block; border-radius:4px; background:linear-gradient(135deg,#0df,#0f9)}
-    footer{opacity:.8; margin-top:22px; font-size:.78rem; color:#9aa4b2}
+
+    @media (min-width: 640px) {
+      .landing-card { padding: 32px 28px 26px; }
+    }
+
+    /* Animations */
+    @keyframes cardEntrance {
+      0% { opacity: 0; transform: translateY(20px) scale(0.97); }
+      100% { opacity: 1; transform: translateY(0) scale(1); }
+    }
+
+    @keyframes fadeSlideUp {
+      0% { opacity: 0; transform: translateY(12px); }
+      100% { opacity: 1; transform: translateY(0); }
+    }
+
+    .anim-1 { animation: fadeSlideUp 0.45s ease 0.05s both; }
+    .anim-2 { animation: fadeSlideUp 0.45s ease 0.10s both; }
+    .anim-3 { animation: fadeSlideUp 0.45s ease 0.15s both; }
+    .anim-4 { animation: fadeSlideUp 0.45s ease 0.20s both; }
+    .anim-5 { animation: fadeSlideUp 0.45s ease 0.26s both; }
+    .anim-6 { animation: fadeSlideUp 0.45s ease 0.32s both; }
+    .anim-7 { animation: fadeSlideUp 0.45s ease 0.38s both; }
+    .anim-8 { animation: fadeSlideUp 0.45s ease 0.44s both; }
+    .anim-9 { animation: fadeSlideUp 0.45s ease 0.50s both; }
+
+    /* Ambient Floating Particles */
+    .particle {
+      position: absolute;
+      width: 4px;
+      height: 4px;
+      border-radius: 50%;
+      background: #f59e0b;
+      box-shadow: 0 0 10px rgba(245, 158, 11, 0.8);
+      pointer-events: none;
+      animation: floatParticle 6s ease-in-out infinite;
+    }
+    .particle.blue {
+      background: #38bdf8;
+      box-shadow: 0 0 10px rgba(56, 189, 248, 0.8);
+    }
+
+    @keyframes floatParticle {
+      0%, 100% { transform: translateY(0) translateX(0) scale(1); opacity: 0.25; }
+      50% { transform: translateY(-14px) translateX(5px) scale(1.3); opacity: 0.85; }
+    }
+
+    /* Profile Avatar Assembly */
+    .avatar-wrapper {
+      position: relative;
+      width: 156px;
+      height: 156px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      margin: 0 auto;
+    }
+
+    .avatar-outer-glow {
+      position: absolute;
+      inset: 6px;
+      border-radius: 50%;
+      background: radial-gradient(circle, rgba(245, 158, 11, 0.28) 0%, rgba(56, 189, 248, 0.16) 55%, transparent 72%);
+      filter: blur(12px);
+      animation: auraPulse 3.8s ease-in-out infinite;
+    }
+
+    @keyframes auraPulse {
+      0%, 100% { transform: scale(1); opacity: 0.7; }
+      50% { transform: scale(1.12); opacity: 1; }
+    }
+
+    .avatar-dashed-ring {
+      position: absolute;
+      inset: 0;
+      border-radius: 50%;
+      border: 1.5px dashed rgba(245, 158, 11, 0.42);
+      animation: spinSlow 22s linear infinite;
+    }
+
+    @keyframes spinSlow {
+      from { transform: rotate(0deg); }
+      to { transform: rotate(360deg); }
+    }
+
+    .avatar-gradient-ring {
+      position: relative;
+      width: 138px;
+      height: 138px;
+      border-radius: 50%;
+      padding: 3.5px;
+      background: conic-gradient(from 0deg, #f59e0b, #fbbf24, #38bdf8, #10b981, #f59e0b);
+      box-shadow: 0 0 26px rgba(245, 158, 11, 0.28);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+    }
+
+    .avatar-inner-gap {
+      width: 100%;
+      height: 100%;
+      border-radius: 50%;
+      background-color: #090e1a;
+      padding: 3px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+    }
+
+    .avatar-img {
+      width: 124px;
+      height: 124px;
+      border-radius: 50%;
+      object-fit: cover;
+      display: block;
+      background: linear-gradient(135deg, #1e293b, #0f172a);
+      transition: transform 0.35s ease;
+    }
+
+    .avatar-wrapper:hover .avatar-img {
+      transform: scale(1.04);
+    }
+
+    .status-dot {
+      position: absolute;
+      bottom: 14px;
+      right: 18px;
+      width: 16px;
+      height: 16px;
+      border-radius: 50%;
+      background-color: #10b981;
+      border: 3px solid #090e1a;
+      box-shadow: 0 0 12px rgba(16, 185, 129, 0.95);
+      z-index: 10;
+      animation: statusPulse 2s ease-in-out infinite;
+    }
+
+    @keyframes statusPulse {
+      0%, 100% { transform: scale(1); }
+      50% { transform: scale(1.18); }
+    }
+
+    /* Live Badge Pill */
+    .pill-wrap {
+      display: flex;
+      justify-content: center;
+      margin-top: 16px;
+    }
+
+    .updates-pill {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      padding: 6px 16px;
+      border-radius: 9999px;
+      background: rgba(245, 158, 11, 0.10);
+      border: 1px solid rgba(245, 158, 11, 0.35);
+      box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.08);
+    }
+
+    .updates-pill-dot {
+      width: 7px;
+      height: 7px;
+      border-radius: 50%;
+      background-color: #10b981;
+      box-shadow: 0 0 8px #10b981;
+      animation: dotBlink 1.6s ease-in-out infinite;
+    }
+
+    .updates-pill-text {
+      font-size: 11px;
+      font-weight: 700;
+      letter-spacing: 0.10em;
+      color: #fde68a;
+      text-transform: uppercase;
+    }
+
+    @keyframes dotBlink {
+      0%, 100% { opacity: 1; transform: scale(1); }
+      50% { opacity: 0.4; transform: scale(0.8); }
+    }
+
+    /* Main Title with Gold-White Gradient */
+    .main-heading {
+      font-size: 1.95rem;
+      font-weight: 900;
+      letter-spacing: 0.03em;
+      text-align: center;
+      text-transform: uppercase;
+      line-height: 1.15;
+      margin-top: 14px;
+      background: linear-gradient(135deg, #ffffff 20%, #fde68a 60%, #f59e0b 100%);
+      -webkit-background-clip: text;
+      -webkit-text-fill-color: transparent;
+      filter: drop-shadow(0 2px 14px rgba(245, 158, 11, 0.25));
+    }
+
+    .subtitle {
+      text-align: center;
+      font-size: 12.5px;
+      font-weight: 500;
+      color: #94a3b8;
+      margin-top: 6px;
+      letter-spacing: 0.01em;
+    }
+
+    /* Human Verification Box */
+    .human-check-box {
+      margin-top: 18px;
+      padding: 12px 14px;
+      border-radius: 14px;
+      background: rgba(15, 23, 42, 0.85);
+      border: 1px solid rgba(56, 189, 248, 0.28);
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      cursor: pointer;
+      user-select: none;
+      transition: all 0.22s ease;
+    }
+
+    .human-check-box:hover {
+      border-color: rgba(56, 189, 248, 0.55);
+      background: rgba(20, 31, 56, 0.95);
+    }
+
+    .human-check-box.verified {
+      border-color: rgba(16, 185, 129, 0.65);
+      background: rgba(6, 78, 59, 0.35);
+    }
+
+    .human-check-left {
+      display: flex;
+      align-items: center;
+      gap: 11px;
+    }
+
+    .human-checkbox {
+      width: 22px;
+      height: 22px;
+      border-radius: 6px;
+      border: 2px solid #38bdf8;
+      background: rgba(5, 8, 15, 0.9);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      transition: all 0.2s ease;
+      flex-shrink: 0;
+    }
+
+    .human-check-box.verified .human-checkbox {
+      background: #10b981;
+      border-color: #10b981;
+      box-shadow: 0 0 12px rgba(16, 185, 129, 0.5);
+    }
+
+    .check-svg {
+      width: 14px;
+      height: 14px;
+      color: #ffffff;
+      opacity: 0;
+      transform: scale(0.5);
+      transition: all 0.2s ease;
+    }
+
+    .human-check-box.verified .check-svg {
+      opacity: 1;
+      transform: scale(1);
+    }
+
+    .human-label {
+      font-size: 13px;
+      font-weight: 600;
+      color: #f1f5f9;
+    }
+
+    .shield-badge {
+      display: flex;
+      align-items: center;
+      gap: 5px;
+      font-size: 10px;
+      font-weight: 600;
+      color: #64748b;
+      text-align: right;
+      line-height: 1.25;
+    }
+
+    /* CTA Button */
+    .cta-wrap {
+      margin-top: 14px;
+    }
+
+    .cta-outer-halo {
+      padding: 6px;
+      border-radius: 9999px;
+      background: linear-gradient(90deg, rgba(245, 158, 11, 0.14), rgba(56, 189, 248, 0.14));
+      border: 1px solid rgba(255, 255, 255, 0.08);
+      transition: transform 0.25s ease, border-color 0.25s ease;
+    }
+
+    .cta-outer-halo:hover {
+      transform: translateY(-2px);
+      border-color: rgba(56, 189, 248, 0.35);
+    }
+
+    .telegram-cta-btn {
+      position: relative;
+      overflow: hidden;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: 11px;
+      width: 100%;
+      padding: 15px 22px;
+      border: none;
+      border-radius: 9999px;
+      background: linear-gradient(135deg, #0ea5e9 0%, #2563eb 100%);
+      color: #ffffff;
+      font-weight: 700;
+      font-size: 1.02rem;
+      letter-spacing: 0.015em;
+      cursor: pointer;
+      box-shadow: 0 10px 26px rgba(14, 165, 233, 0.35), inset 0 1px 1px rgba(255, 255, 255, 0.38);
+      transition: all 0.25s ease;
+    }
+
+    .telegram-cta-btn.locked {
+      background: linear-gradient(135deg, #334155 0%, #1e293b 100%);
+      color: #cbd5e1;
+      box-shadow: none;
+      opacity: 0.85;
+    }
+
+    .telegram-cta-btn.unlocked {
+      background: linear-gradient(135deg, #0ea5e9 0%, #0284c7 50%, #2563eb 100%);
+      color: #ffffff;
+      opacity: 1;
+      animation: pulseCta 2.8s ease-in-out infinite;
+    }
+
+    .telegram-cta-btn.unlocked::after {
+      content: '';
+      position: absolute;
+      top: 0;
+      left: -120%;
+      width: 65%;
+      height: 100%;
+      background: linear-gradient(105deg, transparent 20%, rgba(255, 255, 255, 0.38) 50%, transparent 80%);
+      transform: skewX(-20deg);
+      animation: shimmerSweep 3.4s ease-in-out infinite;
+      pointer-events: none;
+    }
+
+    @keyframes shimmerSweep {
+      0%, 55% { left: -120%; }
+      100% { left: 160%; }
+    }
+
+    @keyframes pulseCta {
+      0%, 100% { box-shadow: 0 10px 26px rgba(14, 165, 233, 0.35), inset 0 1px 1px rgba(255, 255, 255, 0.35); }
+      50% { box-shadow: 0 12px 34px rgba(56, 189, 248, 0.58), inset 0 1px 1px rgba(255, 255, 255, 0.5); }
+    }
+
+    .telegram-cta-btn:active {
+      transform: scale(0.98);
+    }
+
+    .tg-icon-circle {
+      width: 28px;
+      height: 28px;
+      border-radius: 50%;
+      background: #ffffff;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      flex-shrink: 0;
+      box-shadow: 0 2px 6px rgba(0, 0, 0, 0.25);
+    }
+
+    .tg-icon-circle svg {
+      width: 16px;
+      height: 16px;
+      color: #0284c7;
+      margin-left: -2px;
+    }
+
+    .verify-error {
+      display: none;
+      margin-top: 8px;
+      text-align: center;
+      font-size: 11.5px;
+      color: #fbbf24;
+      font-weight: 500;
+    }
+
+    .subtext-row {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: 6px;
+      margin-top: 12px;
+      font-size: 12px;
+      color: #94a3b8;
+    }
+
+    /* 3-Step Flow */
+    .steps-wrap {
+      margin-top: 24px;
+      padding: 0 6px;
+    }
+
+    .steps-row {
+      position: relative;
+      display: flex;
+      align-items: flex-start;
+      justify-content: space-between;
+    }
+
+    .step-line-1, .step-line-2 {
+      position: absolute;
+      top: 23px;
+      height: 2px;
+      z-index: 0;
+      overflow: hidden;
+    }
+
+    .step-line-1 {
+      left: 18%;
+      right: 52%;
+      background: linear-gradient(90deg, rgba(245, 158, 11, 0.35), rgba(56, 189, 248, 0.7));
+    }
+
+    .step-line-2 {
+      left: 52%;
+      right: 18%;
+      background: rgba(255, 255, 255, 0.12);
+    }
+
+    .step-line-1::after, .step-line-2::after {
+      content: '';
+      position: absolute;
+      top: 0;
+      left: -40%;
+      width: 40%;
+      height: 100%;
+      background: linear-gradient(90deg, transparent, #fde68a, #38bdf8, transparent);
+      animation: lineTravel 2.8s linear infinite;
+    }
+
+    .step-line-2::after { animation-delay: 1.4s; }
+
+    @keyframes lineTravel {
+      0% { left: -45%; }
+      100% { left: 115%; }
+    }
+
+    .step-item {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      text-align: center;
+      width: 33.333%;
+      z-index: 2;
+    }
+
+    .step-box {
+      width: 46px;
+      height: 46px;
+      border-radius: 14px;
+      background: #0f172a;
+      border: 1px solid rgba(255, 255, 255, 0.10);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      box-shadow: 0 6px 16px rgba(0, 0, 0, 0.35);
+      transition: transform 0.25s ease, border-color 0.25s ease;
+    }
+
+    .step-item:hover .step-box {
+      transform: translateY(-3px);
+      border-color: rgba(245, 158, 11, 0.5);
+    }
+
+    .step-box-active {
+      border: 1.5px solid rgba(16, 185, 129, 0.65);
+      box-shadow: 0 0 18px rgba(16, 185, 129, 0.22);
+    }
+
+    .step-label {
+      margin-top: 9px;
+      font-size: 11px;
+      line-height: 1.3;
+      color: #cbd5e1;
+      font-weight: 500;
+    }
+
+    /* 2x2 Feature Grid */
+    .features-grid {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 11px;
+      margin-top: 24px;
+    }
+
+    .feature-card {
+      background: rgba(15, 23, 42, 0.68);
+      border: 1px solid rgba(255, 255, 255, 0.08);
+      border-radius: 16px;
+      padding: 13px 13px;
+      display: flex;
+      align-items: center;
+      gap: 11px;
+      transition: transform 0.25s ease, border-color 0.25s ease, background-color 0.25s ease;
+    }
+
+    .feature-card:hover {
+      transform: translateY(-2.5px);
+      background: rgba(23, 35, 62, 0.9);
+      border-color: rgba(245, 158, 11, 0.35);
+    }
+
+    .feature-icon-badge {
+      width: 38px;
+      height: 38px;
+      min-width: 38px;
+      border-radius: 11px;
+      background: linear-gradient(135deg, rgba(255, 255, 255, 0.07), rgba(255, 255, 255, 0.02));
+      border: 1px solid rgba(255, 255, 255, 0.09);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+    }
+
+    .feature-text {
+      font-size: 12.2px;
+      font-weight: 600;
+      line-height: 1.3;
+      color: #f1f5f9;
+    }
+
+    /* Trust Footer */
+    .trust-footer {
+      margin-top: 22px;
+      padding-top: 4px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: 16px;
+      font-size: 11.5px;
+      color: #94a3b8;
+    }
+
+    .trust-item {
+      display: flex;
+      align-items: center;
+      gap: 5px;
+    }
+
+    /* Disclaimer */
+    .disclaimer-box {
+      margin-top: 16px;
+      padding-top: 14px;
+      border-top: 1px solid rgba(255, 255, 255, 0.07);
+      text-align: center;
+      font-size: 10.2px;
+      line-height: 1.48;
+      color: #64748b;
+    }
+
+    .disclaimer-box p {
+      margin-bottom: 7px;
+    }
+
+    .disclaimer-box p:last-child {
+      margin-bottom: 0;
+    }
+
+    .disclaimer-bold {
+      font-weight: 600;
+      color: #94a3b8;
+    }
+
+    /* Bottom-Right Small Agency Promotion Popup */
+    .agency-promo-popup {
+      position: fixed;
+      right: 14px;
+      bottom: 14px;
+      z-index: 999;
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      padding: 6px 10px 6px 9px;
+      border-radius: 9999px;
+      background: rgba(11, 18, 33, 0.92);
+      backdrop-filter: blur(12px);
+      -webkit-backdrop-filter: blur(12px);
+      border: 1px solid rgba(245, 158, 11, 0.35);
+      box-shadow: 0 8px 24px rgba(0, 0, 0, 0.55), 0 0 14px rgba(245, 158, 11, 0.14);
+      animation: promoSlideIn 0.5s cubic-bezier(0.16, 1, 0.3, 1) 0.9s both;
+    }
+
+    @keyframes promoSlideIn {
+      0% { opacity: 0; transform: translateY(16px) scale(0.95); }
+      100% { opacity: 1; transform: translateY(0) scale(1); }
+    }
+
+    .agency-promo-link {
+      display: flex;
+      align-items: center;
+      gap: 7px;
+      text-decoration: none;
+      color: #f8fafc;
+    }
+
+    .agency-dot {
+      width: 6px;
+      height: 6px;
+      border-radius: 50%;
+      background: #f59e0b;
+      box-shadow: 0 0 8px #f59e0b;
+      animation: dotBlink 1.8s ease-in-out infinite;
+      flex-shrink: 0;
+    }
+
+    .agency-text-group {
+      display: flex;
+      flex-direction: column;
+      line-height: 1.15;
+    }
+
+    .agency-label {
+      font-size: 8.5px;
+      font-weight: 600;
+      letter-spacing: 0.06em;
+      text-transform: uppercase;
+      color: #94a3b8;
+    }
+
+    .agency-name {
+      font-size: 11px;
+      font-weight: 700;
+      background: linear-gradient(90deg, #fde68a, #f59e0b);
+      -webkit-background-clip: text;
+      -webkit-text-fill-color: transparent;
+      white-space: nowrap;
+    }
+
+    .agency-close-btn {
+      width: 18px;
+      height: 18px;
+      border-radius: 50%;
+      border: none;
+      background: rgba(255, 255, 255, 0.08);
+      color: #94a3b8;
+      font-size: 11px;
+      line-height: 1;
+      cursor: pointer;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      transition: background 0.2s ease, color 0.2s ease;
+    }
+
+    .agency-close-btn:hover {
+      background: rgba(255, 255, 255, 0.18);
+      color: #ffffff;
+    }
+
+    /* Honeypot */
+    .hp-trap {
+      position: absolute;
+      left: -9999px;
+      width: 1px;
+      height: 1px;
+      opacity: 0;
+      pointer-events: none;
+    }
   </style>
 </head>
 <body>
-  <main class="container">
-    <span class="badge">100% Educational • Policy Safe</span>
-    <h1>Stock Education Hub – Start Learning</h1>
-    <p class="sub">Understand charts & risk before trading</p>
 
-    <div class="pill">🚫 No Buy/Sell Tips • ✅ For Learning Purpose Only</div>
+  <main class="landing-card">
+    <!-- Floating Particles -->
+    <span class="particle" style="top: 15%; left: 12%; animation-delay: 0s;"></span>
+    <span class="particle blue" style="top: 34%; right: 14%; animation-delay: 1.6s; width: 3px; height: 3px;"></span>
+    <span class="particle blue" style="bottom: 32%; left: 9%; animation-delay: 3s; width: 3px; height: 3px;"></span>
+    <span class="particle" style="bottom: 12%; right: 12%; animation-delay: 2.1s;"></span>
 
-    <ul class="bullets" aria-label="What you'll learn">
-      <li>• Chart basics & risk rules (no return promises)</li>
-      <li>• How to read trends without speculation</li>
-      <li>• Market discipline & common mistakes</li>
-    </ul>
+    <!-- Hidden Bot Honeypot -->
+    <input type="text" id="bot_trap" class="hp-trap" tabindex="-1" autocomplete="off" aria-hidden="true" />
 
-    <!-- CTA goes to a page-specific bridge -->
-    <a class="cta" href="bridge-lp58.html" rel="nofollow">Start Learning</a>
+    <!-- 1. Profile Avatar -->
+    <div class="avatar-wrapper anim-1">
+      <div class="avatar-outer-glow"></div>
+      <div class="avatar-dashed-ring"></div>
+      <div class="avatar-gradient-ring">
+        <div class="avatar-inner-gap">
+          <img
+            src="krishna-crypto.jpeg"
+            alt="Krishna Crypto Profile"
+            class="avatar-img"
+            decoding="async"
+            loading="eager"
+            onerror="this.onerror=null; this.src='https://placehold.co/260x260/0f172a/f59e0b?text=KC';"
+          />
+        </div>
+      </div>
+      <span class="status-dot" title="Active Channel"></span>
+    </div>
 
-    <div class="safe"><span class="shield" aria-hidden="true"></span> Ad Policy Friendly Content</div>
+    <!-- 2. Live Updates Pill -->
+    <div class="pill-wrap anim-2">
+      <div class="updates-pill">
+        <span class="updates-pill-dot"></span>
+        <span class="updates-pill-text">DAILY CRYPTO UPDATES</span>
+      </div>
+    </div>
 
-    <p class="fineprint">We focus on concepts & frameworks suitable for beginners.</p>
-    <p class="disclaimer"><em>This website is for educational purposes only. We do not provide investment, trading, or financial advice.</em></p>
+    <!-- 3. Heading -->
+    <h1 class="main-heading anim-3">KRISHNA CRYPTO</h1>
+    <p class="subtitle anim-3">Market Insights • Technical Analysis • Community</p>
 
-    <footer>© <span id="y"></span> Market Basics Learning Hub</footer>
+    <!-- 4. Anti-Bot Human Verification Box -->
+    <div id="humanCheck" class="human-check-box anim-4" role="checkbox" aria-checked="false" tabindex="0">
+      <div class="human-check-left">
+        <div class="human-checkbox">
+          <svg class="check-svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round">
+            <polyline points="20 6 9 17 4 12"></polyline>
+          </svg>
+        </div>
+        <span id="humanLabel" class="human-label">Verify you are human</span>
+      </div>
+      <div class="shield-badge">
+        <svg width="16" height="16" viewBox="0 0 24 24" fill="#38bdf8" style="opacity: 0.85;">
+          <path d="M12 2L4 5v6.09c0 5.05 3.41 9.76 8 10.91 4.59-1.15 8-5.86 8-10.91V5l-8-3zm-1.06 13.54L7.4 12l1.41-1.41 2.12 2.12 4.24-4.24 1.41 1.41-5.64 5.66z"/>
+        </svg>
+        <span>Anti-Bot<br />Protected</span>
+      </div>
+    </div>
+
+    <!-- 5. Protected Telegram CTA Button -->
+    <div class="cta-wrap anim-4">
+      <div class="cta-outer-halo">
+        <button id="joinTgBtn" type="button" class="telegram-cta-btn locked">
+          <span class="tg-icon-circle">
+            <svg viewBox="0 0 24 24" fill="currentColor">
+              <path d="M20.665 3.717l-17.73 6.837c-1.21.486-1.203 1.161-.222 1.462l4.552 1.42 10.532-6.645c.498-.303.953-.14.579.192l-8.533 7.701h-.002l.002.001-.314 4.692c.46 0 .663-.211.921-.46l2.211-2.15 4.599 3.397c.848.467 1.457.227 1.668-.785l3.019-14.228c.309-1.239-.473-1.8-1.282-1.434z"/>
+            </svg>
+          </span>
+          <span id="btnText">Complete check to JOIN &rarr;</span>
+        </button>
+      </div>
+      <div id="verifyError" class="verify-error">Please tick "Verify you are human" above first.</div>
+    </div>
+
+    <!-- 6. Subtext -->
+    <div class="subtext-row anim-5">
+      <svg width="13" height="13" style="color: #f59e0b; flex-shrink: 0;" viewBox="0 0 24 24" fill="currentColor">
+        <path d="M18 8h-1V6c0-2.76-2.24-5-5-5S7 3.24 7 6v2H6c-1.1 0-2 .9-2 2v10c0 1.1.9 2 2 2h12c1.1 0 2-.9 2-2V10c0-1.1-.9-2-2-2zm-6 9c-1.1 0-2-.9-2-2s.9-2 2-2 2 .9 2 2-.9 2-2 2zm3.1-9H8.9V6c0-1.71 1.39-3.1 3.1-3.1 1.71 0 3.1 1.39 3.1 3.1v2z"/>
+      </svg>
+      <span>Opens directly in Telegram &middot; Free</span>
+    </div>
+
+    <!-- 7. 3-Step Flow -->
+    <div class="steps-wrap anim-6">
+      <div class="steps-row">
+        <div class="step-line-1"></div>
+        <div class="step-line-2"></div>
+
+        <div class="step-item">
+          <div class="step-box">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none">
+              <path d="M10 3.5C10 2.67157 10.6716 2 11.5 2C12.3284 2 13 2.67157 13 3.5V10.5H14.2C14.8 10.5 15.3 10.8 15.5 11.2C15.8 11.1 16.2 11 16.6 11C17.4 11 18.1 11.5 18.3 12.2C18.5 12.1 18.8 12 19.1 12C20.1 12 20.9 12.8 20.9 13.8V16.5C20.9 19.5 18.5 22 15.5 22H12.2C10.3 22 8.6 21.1 7.6 19.5L5.3 15.8C4.8 15.1 5.1 14.1 5.9 13.7C6.6 13.4 7.4 13.6 7.8 14.2L9.5 16.5V3.5H10Z" fill="#FBBF24"/>
+            </svg>
+          </div>
+          <span class="step-label">Tap the<br />button</span>
+        </div>
+
+        <div class="step-item">
+          <div class="step-box">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none">
+              <rect x="4" y="9" width="16" height="11" rx="2" fill="#E2E8F0"/>
+              <path d="M4 11L12 16L20 11" stroke="#94A3B8" stroke-width="1.5" stroke-linecap="round"/>
+              <path d="M12 3V11M12 11L9 8M12 11L15 8" stroke="#38BDF8" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
+            </svg>
+          </div>
+          <span class="step-label">Request<br />to Join</span>
+        </div>
+
+        <div class="step-item">
+          <div class="step-box step-box-active">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none">
+              <rect x="3" y="3" width="18" height="18" rx="4" fill="#10B981"/>
+              <path d="M8 12.5L10.8 15.3L16.5 9.2" stroke="#FFFFFF" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
+            </svg>
+          </div>
+          <span class="step-label">Get<br />approved</span>
+        </div>
+      </div>
+    </div>
+
+    <!-- 8. 2x2 Crypto Feature Grid -->
+    <div class="features-grid anim-7">
+      <div class="feature-card">
+        <div class="feature-icon-badge">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none">
+            <rect x="3" y="3" width="18" height="18" rx="3" fill="#1E293B"/>
+            <rect x="6.5" y="11" width="2.5" height="7" rx="0.8" fill="#10B981"/>
+            <rect x="10.75" y="6.5" width="2.5" height="11.5" rx="0.8" fill="#F59E0B"/>
+            <rect x="15" y="9" width="2.5" height="9" rx="0.8" fill="#38BDF8"/>
+          </svg>
+        </div>
+        <div class="feature-text">Daily Market<br />Analysis</div>
+      </div>
+
+      <div class="feature-card">
+        <div class="feature-icon-badge">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none">
+            <circle cx="12" cy="12" r="9" fill="#F59E0B" fill-opacity="0.2" stroke="#F59E0B" stroke-width="1.8"/>
+            <path d="M12 7v10M9.5 9.5c0-1.1 1.1-2 2.5-2s2.5.9 2.5 2-1.1 2-2.5 2-2.5.9-2.5 2 1.1 2 2.5 2 2.5-.9 2.5-2" stroke="#FDE68A" stroke-width="1.8" stroke-linecap="round"/>
+          </svg>
+        </div>
+        <div class="feature-text">Crypto<br />Learning</div>
+      </div>
+
+      <div class="feature-card">
+        <div class="feature-icon-badge">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none">
+            <path d="M12 2.5L4.5 5.8V11.5C4.5 16.3 7.7 20.7 12 21.8C16.3 20.7 19.5 16.3 19.5 11.5V5.8L12 2.5Z" fill="#38BDF8"/>
+            <path d="M12 2.5V21.8C16.3 20.7 19.5 16.3 19.5 11.5V5.8L12 2.5Z" fill="#0284C7"/>
+          </svg>
+        </div>
+        <div class="feature-text">Risk<br />Management</div>
+      </div>
+
+      <div class="feature-card">
+        <div class="feature-icon-badge">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none">
+            <path d="M12 4C6.9 4 3 7.3 3 11.4C3 13.6 4.1 15.6 5.9 16.9L5 20L8.6 18.4C9.7 18.7 10.8 18.8 12 18.8C17.1 18.8 21 15.5 21 11.4C21 7.3 17.1 4 12 4Z" fill="#E2E8F0"/>
+          </svg>
+        </div>
+        <div class="feature-text">Active<br />Community</div>
+      </div>
+    </div>
+
+    <!-- 9. Footer -->
+    <footer class="trust-footer anim-8">
+      <div class="trust-item">
+        <svg width="13" height="13" style="color: #f59e0b;" viewBox="0 0 24 24" fill="currentColor">
+          <path d="M18 8h-1V6c0-2.76-2.24-5-5-5S7 3.24 7 6v2H6c-1.1 0-2 .9-2 2v10c0 1.1.9 2 2 2h12c1.1 0 2-.9 2-2V10c0-1.1-.9-2-2-2zm-6 9c-1.1 0-2-.9-2-2s.9-2 2-2 2 .9 2 2-.9 2-2 2zm3.1-9H8.9V6c0-1.71 1.39-3.1 3.1-3.1 1.71 0 3.1 1.39 3.1 3.1v2z"/>
+        </svg>
+        <span>Secure link</span>
+      </div>
+      <div class="trust-item">
+        <svg width="13" height="13" style="color: #38bdf8;" viewBox="0 0 24 24" fill="currentColor">
+          <path d="M13 2L4 14h7l-1 8 9-12h-7l1-8z"/>
+        </svg>
+        <span>Instant access</span>
+      </div>
+      <div class="trust-item">
+        <svg width="13" height="13" style="color: #10b981;" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+          <polyline points="20 6 9 17 4 12"></polyline>
+        </svg>
+        <span>No fees</span>
+      </div>
+    </footer>
+
+    <!-- 10. Disclaimer -->
+    <div class="disclaimer-box anim-9">
+      <p>
+        <span class="disclaimer-bold">Disclaimer:</span> This channel is strictly for educational and informational purposes only. We are not financial advisors and do not provide any buy/sell recommendations or guaranteed returns. Cryptocurrency trading involves high market risk; please do your own research or consult a certified advisor before investing.
+      </p>
+      <p>
+        This site is not a part of the Facebook™ website or Facebook™ Inc. Additionally, this site is NOT endorsed by Facebook™ in any way. FACEBOOK™ is a trademark of FACEBOOK™, Inc.
+      </p>
+    </div>
   </main>
 
+  <!-- Bottom-Right Small Agency Promotion Popup -->
+  <div id="agencyPromo" class="agency-promo-popup">
+    <a href="https://t.me/+56OKUJQwnOZlNjQ1" target="_blank" rel="noopener noreferrer" class="agency-promo-link">
+      <span class="agency-dot"></span>
+      <span class="agency-text-group">
+        <span class="agency-label">Promoted by</span>
+        <span class="agency-name">Digital Ads Experts</span>
+      </span>
+    </a>
+    <button type="button" class="agency-close-btn" aria-label="Close" onclick="document.getElementById('agencyPromo').style.display='none';">&times;</button>
+  </div>
+
+  <!-- Anti-Fake-Click & Bot Protection Script -->
   <script>
-    document.getElementById('y').textContent = new Date().getFullYear();
-  </script>
-</body>
-</html>
+    (function () {
+      const pageLoadTime = Date.now();
+      const MIN_DWELL_MS = 1000;
+      // Base64 encoded link for: https://t.me/+ZirzXv9sdNEzOTk1
+      const encodedLink = "aHR0cHM6Ly90Lm1lLytZaXJ6WHY5c2RORXpPVGsx";
+
+      const checkBox = document.getElementById("humanCheck");
+      const humanLabel = document.getElementById("humanLabel");
+      const joinBtn = document.getElementById("joinTgBtn");
+      const btnText = document.getElementById("btnText");
+      const errorMsg = document.getElementById("verifyError");
+      const botTrap = document.getElementById("bot_trap");
+
+      let isVerified = false;
+      let hasPointerMoved = false;
+
+      ["mousemove", "touchstart", "pointerdown"].forEach(function (evt) {
+        window.addEventListener(evt, function () {
+          hasPointerMoved = true;
+        }, { once: true, passive: true });
+      });
+
+      function isBotEnvironment(e) {
+        if (botTrap && botTrap.value !== "") return true;
+        if (navigator.webdriver) return true;
+        if (!e || !e.isTrusted) return true;
+        return false;
+      }
+
+      checkBox.addEventListener("click", function (e) {
+        if (isBotEnvironment(e)) return;
+        const dwell = Date.now() - pageLoadTime;
+        if (dwell < MIN_DWELL_MS && !hasPointerMoved) {
+          errorMsg.textContent = "Please wait a moment and try again.";
+          errorMsg.style.display = "block
