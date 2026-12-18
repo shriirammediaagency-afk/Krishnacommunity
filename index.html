@@ -1029,4 +1029,51 @@
         const dwell = Date.now() - pageLoadTime;
         if (dwell < MIN_DWELL_MS && !hasPointerMoved) {
           errorMsg.textContent = "Please wait a moment and try again.";
-          errorMsg.style.display = "block
+          errorMsg.style.display = "block";
+          return;
+        }
+
+        isVerified = true;
+        checkBox.classList.add("verified");
+        checkBox.setAttribute("aria-checked", "true");
+        humanLabel.textContent = "Human verified ✓";
+        errorMsg.style.display = "none";
+
+        joinBtn.classList.remove("locked");
+        joinBtn.classList.add("unlocked");
+        btnText.innerHTML = "JOIN Krishna Crypto &rarr;";
+      });
+
+      checkBox.addEventListener("keydown", function (e) {
+        if (e.key === "Enter" || e.key === " ") {
+          e.preventDefault();
+          checkBox.click();
+        }
+      });
+
+      joinBtn.addEventListener("click", function (e) {
+        e.preventDefault();
+        if (isBotEnvironment(e)) return;
+
+        if (!isVerified) {
+          errorMsg.textContent = 'Please tick "Verify you are human" above first.';
+          errorMsg.style.display = "block";
+          checkBox.style.borderColor = "#fbbf24";
+          setTimeout(function () {
+            checkBox.style.borderColor = "";
+          }, 1200);
+          return;
+        }
+
+        // Fire Meta Pixel Lead event ONLY for verified human clicks
+        if (typeof fbq === "function") {
+          fbq("track", "Lead", { content_name: "Krishna Crypto Telegram Join" });
+        }
+
+        const targetUrl = atob(encodedLink);
+        window.open(targetUrl, "_blank", "noopener,noreferrer");
+      });
+    })();
+  </script>
+</body>
+</html>
