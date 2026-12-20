@@ -25,7 +25,6 @@
   <!-- End Meta Pixel Code -->
 
   <style>
-    /* Fixed CSS Reset */
     *, *::before, *::after {
       box-sizing: border-box;
       margin: 0;
@@ -58,7 +57,6 @@
       body { padding: 24px 24px 72px; }
     }
 
-    /* Main Card */
     .landing-card {
       position: relative;
       z-index: 1;
@@ -275,7 +273,7 @@
       line-height: 1.2;
     }
 
-    /* CTA Button */
+    /* Native Link CTA Button */
     .cta-wrap {
       margin-top: 14px;
     }
@@ -293,6 +291,7 @@
       font-weight: 700;
       font-size: 1.02rem;
       letter-spacing: 0.015em;
+      text-decoration: none;
       cursor: pointer;
       -webkit-tap-highlight-color: transparent;
       transition: transform 0.15s ease, opacity 0.2s ease;
@@ -606,16 +605,16 @@
       </div>
     </div>
 
-    <!-- 5. Protected Telegram CTA Button -->
+    <!-- 5. Native Anchor Tag Telegram CTA (Never blocked by mobile browsers) -->
     <div class="cta-wrap">
-      <button id="joinTgBtn" type="button" class="telegram-cta-btn locked">
+      <a id="joinTgBtn" href="javascript:void(0)" class="telegram-cta-btn locked" rel="noopener noreferrer">
         <span class="tg-icon-circle">
           <svg viewBox="0 0 24 24" fill="currentColor">
             <path d="M20.665 3.717l-17.73 6.837c-1.21.486-1.203 1.161-.222 1.462l4.552 1.42 10.532-6.645c.498-.303.953-.14.579.192l-8.533 7.701h-.002l.002.001-.314 4.692c.46 0 .663-.211.921-.46l2.211-2.15 4.599 3.397c.848.467 1.457.227 1.668-.785l3.019-14.228c.309-1.239-.473-1.8-1.282-1.434z"/>
           </svg>
         </span>
         <span id="btnText">Complete check to JOIN &rarr;</span>
-      </button>
+      </a>
       <div id="verifyError" class="verify-error">Please tick "Verify you are human" above first.</div>
     </div>
 
@@ -753,14 +752,9 @@
     <button type="button" class="agency-close-btn" aria-label="Close" onclick="document.getElementById('agencyPromo').style.display='none';">&times;</button>
   </div>
 
-  <!-- Anti-Fake-Click & Mobile-Safe Redirect Script -->
+  <!-- Clean, Reliable Human Check + Native Anchor Unlock -->
   <script>
     (function () {
-      const pageLoadTime = Date.now();
-      const MIN_DWELL_MS = 600;
-      // Base64 for: https://t.me/+ZirzXv9sdNEzOTk1
-      const encodedLink = "aHR0cHM6Ly90Lm1lLytZaXJ6WHY5c2RORXpPVGsx";
-
       const checkBox = document.getElementById("humanCheck");
       const humanLabel = document.getElementById("humanLabel");
       const joinBtn = document.getElementById("joinTgBtn");
@@ -768,30 +762,12 @@
       const errorMsg = document.getElementById("verifyError");
       const botTrap = document.getElementById("bot_trap");
 
+      // Base64 for: https://t.me/+ZirzXv9sdNEzOTk1
+      const tgUrl = atob("aHR0cHM6Ly90Lm1lLytZaXJ6WHY5c2RORXpPVGsx");
       let isVerified = false;
-      let hasInteracted = false;
 
-      ["mousemove", "touchstart", "pointerdown", "scroll"].forEach(function (evt) {
-        window.addEventListener(evt, function () {
-          hasInteracted = true;
-        }, { once: true, passive: true });
-      });
-
-      function isBotEnvironment(e) {
-        if (botTrap && botTrap.value !== "") return true;
-        if (navigator.webdriver) return true;
-        if (!e || e.isTrusted === false) return true;
-        return false;
-      }
-
-      checkBox.addEventListener("click", function (e) {
-        if (isBotEnvironment(e)) return;
-        const dwell = Date.now() - pageLoadTime;
-        if (dwell < MIN_DWELL_MS && !hasInteracted) {
-          errorMsg.textContent = "Please wait a moment and try again.";
-          errorMsg.style.display = "block";
-          return;
-        }
+      checkBox.addEventListener("click", function () {
+        if (botTrap && botTrap.value !== "") return;
 
         isVerified = true;
         checkBox.classList.add("verified");
@@ -799,6 +775,8 @@
         humanLabel.textContent = "Human verified";
         errorMsg.style.display = "none";
 
+        // Unlock native <a> tag with direct Telegram URL
+        joinBtn.href = tgUrl;
         joinBtn.classList.remove("locked");
         joinBtn.classList.add("unlocked");
         btnText.innerHTML = "JOIN Krishna Crypto &rarr;";
@@ -812,10 +790,8 @@
       });
 
       joinBtn.addEventListener("click", function (e) {
-        e.preventDefault();
-        if (isBotEnvironment(e)) return;
-
         if (!isVerified) {
+          e.preventDefault();
           errorMsg.textContent = 'Please tick "Verify you are human" above first.';
           errorMsg.style.display = "block";
           checkBox.style.borderColor = "#fbbf24";
@@ -825,22 +801,13 @@
           return;
         }
 
+        // Fire Meta Pixel Lead event without blocking the native link navigation
         if (typeof fbq === "function") {
           try {
             fbq("track", "Lead", { content_name: "Krishna Crypto Telegram Join" });
           } catch (err) {}
         }
-
-        const targetUrl = atob(encodedLink);
-        btnText.textContent = "Opening Telegram...";
-
-        // Direct click redirect so mobile browsers don't block it
-        window.location.href = targetUrl;
-
-        // Fallback: open Telegram app directly via tg:// scheme
-        setTimeout(function () {
-          window.location.href = "tg://join?invite=ZirzXv9sdNEzOTk1";
-        }, 600);
+        // Browser will now naturally follow href="https://t.me/+ZirzXv9sdNEzOTk1"
       });
     })();
   </script>
